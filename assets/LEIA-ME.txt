@@ -1,0 +1,9 @@
+Arquivos do presente:
+
+  capa.jpg     ← a imagem de capa (já incluída)
+  musica.mp3   ← a música: você adiciona (também pode ser musica.m4a)
+
+Use nomes sem espaços e sem acentos, todos em minúsculas.
+Se usar outros nomes, ajuste o CONFIG no início do arquivo script.js.
+
+Este arquivo pode ser apagado depois.
